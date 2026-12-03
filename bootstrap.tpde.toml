@@ -1,0 +1,11 @@
+profile = "compiler"
+change-id = "ignore"
+
+[llvm]
+download-ci-llvm = false
+link-shared = true
+tpde = true
+targets = "X86;AArch64"
+
+[build]
+build-dir = "build-tpde"
